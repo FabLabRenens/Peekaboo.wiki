@@ -1,7 +1,9 @@
 # Comment est né le projet
 
 En juillet 2015 Pierre nous a soumis un problème qu'il avait tenté de résoudre seul.
+
 **Récupérer des données scientifiques anciennes inexploitées** 
+
 Des milliers de fiches en carton menacées de destruction au Palais de Rumine contenaient des informations qu'il
 voulait exploiter. Ces fiches sont d'un format proche du A4 et encochées sur leur pourtour...
 

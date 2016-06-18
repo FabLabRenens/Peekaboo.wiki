@@ -14,7 +14,7 @@ Il nous a semblé qu'une application ****web**** pouvait seule répondre à ces 
   * **Tout** pouvoir mettre sur un clef USB - données et application - reste le paradigme idéal
   * SQLite set particulièrement pratique pour importer et exporter des fichiers structurés pour des feuilles de calcul
 
-## La visionneuse est donc livrée sous la forme d'une clef USB qui contient les images des fiches, l'application et...
+### La visionneuse est donc livrée sous la forme d'une clef USB qui contient les images des fiches, l'application et...
 * 3 racines
   * L'une contenant les exécutables pour Linux
   * L'autre pour Windows
